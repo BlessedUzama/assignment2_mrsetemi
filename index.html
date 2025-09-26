@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <img src="./assets/Group 12.svg" alt="" />
+      <div class="cart-icon">
+        <img src="./assets/Group 3.1.svg" alt="" />
+        <span class="cart-count">0</span>
+        <div class="cart-dropdown"></div>
+      </div>
+    </header>
+    <main>
+      <div
+        class="featured-product"
+        data-id="samurai"
+        data-title="Samurai King Resting"
+        data-price="200"
+        data-image="./assets/pexels-evgeny-tchebotarev-2187304 (1) 1.png"
+      >
+        <div class="headtext">
+          <h1>Samurai King Resting</h1>
+          <button class="add-cart">ADD TO CART</button>
+        </div>
+
+        <div class="image-container">
+          <img
+            src="./assets/pexels-evgeny-tchebotarev-2187304 (1) 1.png"
+            alt="shiba inu"
+          />
+          <p class="photo-label">Photo of the day</p>
+        </div>
+        <button class="add-cart" id="mobile-add-to-cart">ADD TO CART</button>
+      </div>
+
+      <div class="product-info-session">
+        <div class="product-description">
+          <h3>About the Samurai King Resting</h3>
+          <h3 class="category">Pets</h3>
+          <p class="description">
+            So how did the classical Latin become so incoherent? According to
+            McClintock, a 15th century typesetter likely scrambled part of
+            Cicero's De Finibus in order to provide placeholder text to mockup
+            various fonts for a type specimen book. So how did the classical
+            Latin become so incoherent? According to McClintock, a 15th century
+            typesetter likely scrambled part of Cicero's De Finibus in order to
+            provide placeholder
+          </p>
+          <p>
+            text to mockup various fonts for a type specimen book. So how did
+            the classical Latin become so incoherent? According to McClintock.
+          </p>
+        </div>
+
+        <div class="product-extras">
+          <div class="related-products">
+            <h3>People also buy</h3>
+            <div class="images">
+              <img src="./assets/Rectangle 10.png" alt="painting" />
+              <img src="./assets/Rectangle 10.1.png" alt="painting" />
+              <img src="./assets/Rectangle 10.2.png" alt="egg balloon" />
+            </div>
+          </div>
+          <div class="product-details">
+            <p class="details">Details</p>
+            <p>Size: 1020 x 1020 pixel</p>
+            <p>Size: 15 mb</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-sort-bar">
+        <div class="filter-sort-wrapper">
+          <h2>Photography / <span>Premium Photos</span></h2>
+
+          <button class="filter-toggle">
+            <img src="./assets/Group.svg" alt="filter icon" />
+          </button>
+
+          <div class="sort-controls">
+            <img src="./assets/sort.svg" alt="sort icon" />
+            <p>Sort By:</p>
+            <button>
+              <img src="./assets/Vector 16.svg" alt="dropdown arrow" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="shop-layout">
+        <div class="sidebar-overlay">
+          <aside class="sidebar">
+            <button class="close-filter">✕</button>
+
+            <section class="filter-category">
+              <h3>Category</h3>
+              <ul>
+                <li>
+                  <label><input type="checkbox" value="People"/> People</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Premium" /> Premium</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Pets"/> Pets</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Food"/> Food</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Landmark"/> Landmarks</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Cities"/> Cities</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="Nature"/> Nature</label>
+                </li>
+              </ul>
+            </section>
+
+            <section class="filter-price">
+              <h3>Price range</h3>
+              <ul>
+                <li>
+                  <label><input type="checkbox" value="under-20"/> Lower than $20</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="20-100"/> $20 - $100</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="100-200"/> $100 - $200</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" value="over-200"/> More than $200</label>
+                </li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+
+        <div class="products-wrapper">
+          <section class="products">
+            <div
+              class="product-card"
+              data-id="1"
+              data-title="Red Bench"
+              data-price="3.89"
+              data-category="People" 
+              data-image="./assets/Rectangle 2.png"
+            >
+              <span class="badge">Best Seller</span>
+              <img src="./assets/Rectangle 2.png" alt="red bench" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">People</p>
+              <h4 class="title">Red Bench</h4>
+              <p class="price">$3.89</p>
+            </div>
+
+            <div
+              class="product-card"
+              data-id="2"
+              data-title="Egg Balloon"
+              data-price="93.89"
+              data-category="Food" 
+              data-image="./assets/Rectangle 2.1.png"
+            >
+              <img src="./assets/Rectangle 2.1.png" alt="egg balloon" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">Food</p>
+              <h4 class="title">Egg Balloon</h4>
+              <p class="price">$93.89</p>
+            </div>
+
+            <div
+              class="product-card"
+              data-id="3"
+              data-title="Egg Balloon"
+              data-price="93.89"
+              data-category="Food" 
+              data-image="./assets/Rectangle 2.1.png"
+            >
+              <img src="./assets/Rectangle 2.1.png" alt="egg balloon" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">Food</p>
+              <h4 class="title">Egg Balloon</h4>
+              <p class="price">$93.89</p>
+            </div>
+
+            <div
+              class="product-card"
+              data-id="4"
+              data-title="Man"
+              data-price="100.00"
+              data-category="People" 
+              data-image="./assets/Rectangle 2.4.png"
+            >
+              <img src="./assets/Rectangle 2.4.png" alt="man" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">People</p>
+              <h4 class="title">Man</h4>
+              <p class="price">$100.00</p>
+            </div>
+
+            <div
+              class="product-card"
+              data-id="5"
+              data-title="Architecture"
+              data-price="101.00"
+              data-category="Landmark" 
+              data-image="./assets/Rectangle 2.5.png"
+            >
+              <img src="./assets/Rectangle 2.5.png" alt="Landmark" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">Landmark</p>
+              <h4 class="title">Architecture</h4>
+              <p class="price">$101.00</p>
+            </div>
+
+            <div
+              class="product-card"
+              data-id="6"
+              data-title="Architecture"
+              data-price="101.00"
+              data-category="Landmark" 
+              data-image="./assets/Rectangle 2.5.png"
+            >
+              <img src="./assets/Rectangle 2.5.png" alt="Landmark" />
+              <button class="add-cart">Add to Cart</button>
+              <p class="category">Landmark</p>
+              <h4 class="title">Architecture</h4>
+              <p class="price">$101.00</p>
+            </div>
+          </section>
+
+          <div class="pagination-container">
+            <nav class="pagination">
+              <button>
+                <img src="./assets/Vector 1.svg" alt="forward arrow" />
+              </button>
+              <a href="#">1</a>
+              <a href="#">2</a>
+              <a href="#">3</a>
+              <a href="#">4</a>
+              <button>
+                <img src="./assets/Vector 2.svg" alt="backward arrow" />
+              </button>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
